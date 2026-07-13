@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanjay G — AI/ML &amp; Full-Stack Developer Portfolio | Chennai</title>
+<meta name="description" content="Portfolio of Sanjay G, an AI &amp; Data Science undergraduate from Chennai building computer vision, machine learning and full-stack systems. Browse 20+ shipped projects, experience and skills.">
+<meta name="keywords" content="Sanjay G, Sanjay Guruvayurappan, AI Developer, Machine Learning Engineer, Data Science Portfolio, Full Stack Developer Chennai, SRM Easwari Engineering College, Computer Vision Projects, Python Developer">
+<meta name="author" content="Sanjay G">
+<link rel="canonical" href="https://sanjaygoffl.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sanjay G — AI/ML & Full-Stack Developer Portfolio">
+<meta property="og:description" content="AI & Data Science undergraduate building computer vision, ML and full-stack systems. Explore projects, experience and skills.">
+<meta property="og:url" content="https://sanjaygoffl.github.io/">
+<meta property="og:site_name" content="Sanjay G — Portfolio">
+<meta property="og:image" content="https://sanjaygoffl.github.io/og-card.png">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sanjay G — AI/ML & Full-Stack Developer Portfolio">
+<meta name="twitter:description" content="AI & Data Science undergraduate building computer vision, ML and full-stack systems.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2314151B'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='58' font-weight='700' fill='%23D6A73C' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sanjay G",
+  "alternateName": "Sanjay Guruvayurappan",
+  "url": "https://sanjaygoffl.github.io/",
+  "image": "https://sanjaygoffl.github.io/og-card.png",
+  "jobTitle": "AI & Data Science Undergraduate / Full-Stack Developer",
+  "email": "mailto:sanjayguruvayurappan@gmail.com",
+
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Chennai",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "SRM Easwari Engineering College"
+  },
+  "sameAs": [
+    "https://github.com/SanjayGoffl",
+    "https://linkedin.com/in/sanjaygoffl1105/"
+  ],
+  "knowsAbout": ["Machine Learning", "Computer Vision", "Full-Stack Development", "Data Science", "Python", "React", "FastAPI"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Title bar -->
+<header class="titlebar">
+  <div class="titlebar__left">
+    <button class="titlebar__menu" id="menuToggle" aria-expanded="false" aria-controls="sidebar" aria-label="Toggle file explorer">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="titlebar__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    <span class="titlebar__path">sanjay-g / portfolio</span>
+  </div>
+  <div class="titlebar__branch">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3.25a1.75 1.75 0 1 1-3.5 0 1.75 1.75 0 0 1 3.5 0Zm-.44 3.94A1.75 1.75 0 1 0 3 7.19v1.62a1.75 1.75 0 0 0 1.75 1.75h3.5A1.75 1.75 0 0 0 10 8.56V7.19a1.75 1.75 0 1 0-1.5 0v1.37a.25.25 0 0 1-.25.25h-3.5a.25.25 0 0 1-.25-.25V7.19ZM12.25 5a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5Z"></path></svg>
+    main — <span class="build-ok">build passing</span>
+  </div>
+</header>
+
+<div class="shell">
+  <!-- File explorer sidebar -->
+  <nav class="sidebar" id="sidebar" aria-label="Section navigation">
+    <p class="sidebar__label">EXPLORER</p>
+    <ul class="tree">
+      <li><a href="#about" class="tree__file" data-target="about"><span class="tree__icon">◆</span>about.md</a></li>
+      <li class="tree__folder-item">
+        <button class="tree__folder" id="projectsToggle" aria-expanded="true">
+          <span class="tree__chevron">▾</span><span class="tree__icon">▤</span>projects/
+        </button>
+        <ul class="tree__children" id="projectsChildren">
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="ai-dev-tools"><span class="tree__icon">•</span>ai-dev-tools/</a></li>
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="healthcare"><span class="tree__icon">•</span>healthcare/</a></li>
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="smart-iot"><span class="tree__icon">•</span>smart-systems-iot/</a></li>
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="web-apps"><span class="tree__icon">•</span>web-apps/</a></li>
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="programming"><span class="tree__icon">•</span>programming/</a></li>
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="biz"><span class="tree__icon">•</span>business-analytics/</a></li>
+          <li><a href="#projects" class="tree__file tree__file--nested" data-target="projects" data-filter="research"><span class="tree__icon">•</span>research/</a></li>
+        </ul>
+      </li>
+      <li><a href="#experience" class="tree__file" data-target="experience"><span class="tree__icon">◆</span>experience.log</a></li>
+      <li><a href="#skills" class="tree__file" data-target="skills"><span class="tree__icon">◆</span>skills.json</a></li>
+      <li><a href="#achievements" class="tree__file" data-target="achievements"><span class="tree__icon">◆</span>achievements.md</a></li>
+      <li><a href="#contact" class="tree__file" data-target="contact"><span class="tree__icon">◆</span>contact.sh</a></li>
+    </ul>
+
+    <div class="sidebar__footer">
+      <p class="sidebar__status"><span class="status-dot"></span> available for internships</p>
+    </div>
+  </nav>
+
+  <div class="scrim" id="scrim"></div>
+
+  <!-- Main -->
+  <main id="main">
+
+    <!-- HERO / about.md -->
+    <section class="section hero" id="about" aria-labelledby="hero-heading">
+      <p class="breadcrumb">~/portfolio/<span class="breadcrumb__file">about.md</span></p>
+
+      <div class="hero__grid">
+        <div class="reveal reveal--1">
+          <p class="eyebrow"><span class="type-cursor" id="eyebrowText">// AI &amp; Data Science undergraduate — Chennai, India</span></p>
+          <h1 id="hero-heading">Sanjay G builds systems that<br>turn <span class="hl-add" data-scramble="noisy signal">noisy signal</span> into <span class="hl-gold" data-scramble="working software">working software</span>.</h1>
+          <p class="hero__lede">
+            I'm a 2nd-year AI &amp; Data Science student at SRM Easwari Engineering College. Most days
+            I'm somewhere between a Jupyter notebook and a FastAPI server — training computer-vision
+            models, wiring up LLM agents, or shipping full-stack tools for research teams that actually
+            get used.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View projects</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong data-count="23">0</strong><span>shipped projects</span></li>
+            <li><strong data-count="98" data-suffix="%">0</strong><span>peak model accuracy</span></li>
+            <li><strong data-count="2">0</strong><span>internships</span></li>
+            <li><strong data-count="8.79" data-decimal="1">0</strong><span>CGPA / 10</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__log reveal reveal--2" aria-label="Project activity log">
+          <div class="hero__log-bar">
+            <span class="titlebar__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>git log --oneline --stat</span>
+          </div>
+          <div class="hero__log-scroll">
+            <ul class="commit-list" id="commitList">
+              <li><span class="commit-hash">a3f9c2e</span> feat: shipped RepoIQ, repo analysis <span class="diff-add">+5min</span></li>
+              <li><span class="commit-hash">7b1d0aa</span> feat: FaceNet attendance pipeline <span class="diff-add">+98% acc</span></li>
+              <li><span class="commit-hash">c44e701</span> perf: cut manual attendance time <span class="diff-del">-80%</span></li>
+              <li><span class="commit-hash">991aa4d</span> feat: ProductScope multi-agent system <span class="diff-add">+3 agents</span></li>
+              <li><span class="commit-hash">5e02b18</span> feat: grape disease classifier <span class="diff-add">+98.2% acc</span></li>
+              <li><span class="commit-hash">108cfa2</span> feat: bus tracker goes live <span class="diff-add">+32★</span></li>
+              <li><span class="commit-hash">2d47aa9</span> feat: health prediction model <span class="diff-add">+91% acc</span></li>
+              <li><span class="commit-hash">f01bb3e</span> chore: SAP BI dashboards for internship <span class="diff-add">+3 reports</span></li>
+              <li><span class="commit-hash">c8813de</span> feat: PhD application portal, multi-role <span class="diff-add">+3 roles</span></li>
+              <li><span class="commit-hash">a3f9c2e</span> feat: shipped RepoIQ, repo analysis <span class="diff-add">+5min</span></li>
+              <li><span class="commit-hash">7b1d0aa</span> feat: FaceNet attendance pipeline <span class="diff-add">+98% acc</span></li>
+              <li><span class="commit-hash">c44e701</span> perf: cut manual attendance time <span class="diff-del">-80%</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <p class="breadcrumb">~/portfolio/projects/<span class="breadcrumb__file" id="activeFolder">ai-dev-tools</span></p>
+      <h2 id="projects-heading">projects/</h2>
+      <p class="section__intro reveal">Grouped the way the repo itself is — by what the code is actually for. Flagship builds are starred.</p>
+
+      <div class="tabs" id="tabs" role="tablist" aria-label="Project categories">
+        <button class="tab is-active" data-filter="ai-dev-tools" role="tab" aria-selected="true">ai-dev-tools/</button>
+        <button class="tab" data-filter="healthcare" role="tab" aria-selected="false">healthcare/</button>
+        <button class="tab" data-filter="smart-iot" role="tab" aria-selected="false">smart-systems-iot/</button>
+        <button class="tab" data-filter="web-apps" role="tab" aria-selected="false">web-apps/</button>
+        <button class="tab" data-filter="programming" role="tab" aria-selected="false">programming/</button>
+        <button class="tab" data-filter="biz" role="tab" aria-selected="false">business-analytics/</button>
+        <button class="tab" data-filter="research" role="tab" aria-selected="false">research/</button>
+        <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+
+        <!-- ai-dev-tools -->
+        <article class="card card--flagship" data-cat="ai-dev-tools">
+          <div class="card__top">
+            <span class="card__star" title="Flagship project">★</span>
+            <h3>ProductScope AI</h3>
+            <span class="card__badge">Public · MIT</span>
+          </div>
+          <p>Multi-agent research system for startup market validation. Agents gather signal, a
+          human-verification pipeline keeps only validated data, and a simulation engine models
+          launch, adoption and pricing outcomes.</p>
+          <ul class="card__diff">
+            <li class="diff-add">+ human-verification layer before data is trusted</li>
+            <li class="diff-add">+ simulation engine for launch/adoption/pricing</li>
+          </ul>
+          <div class="card__tags"><span>Python</span><span>LLM Agents</span><span>Workflow Design</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/productspace" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card card--flagship" data-cat="ai-dev-tools">
+          <div class="card__top">
+            <span class="card__star" title="Flagship project">★</span>
+            <h3>RepoIQ</h3>
+            <span class="card__badge">Public</span>
+          </div>
+          <p>Ingests any GitHub repo and auto-generates structured summaries of architecture,
+          modules and dependencies with local LLMs via Ollama — nothing leaves the machine.</p>
+          <ul class="card__diff">
+            <li class="diff-del">− hours of manual code reading, down to &lt;5 min</li>
+            <li class="diff-add">+ tested across 10+ repos, fully offline</li>
+          </ul>
+          <div class="card__tags"><span>Python</span><span>GitHub API</span><span>Ollama</span><span>LLM</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/repoiq" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card card--flagship" data-cat="ai-dev-tools">
+          <div class="card__top">
+            <span class="card__star" title="Flagship project">★</span>
+            <h3>Attendance Tracking System</h3>
+            <span class="card__badge">Public</span>
+          </div>
+          <p>Real-time facial-recognition attendance with FaceNet embeddings and MTCNN detection,
+          plus a web UI for enrollment and live tracking.</p>
+          <ul class="card__diff">
+            <li class="diff-add">+ 98% recognition accuracy across 50+ people</li>
+            <li class="diff-del">− 80% manual recording time removed</li>
+            <li class="diff-add">+ ~20 FPS on CPU only, no GPU needed</li>
+          </ul>
+          <div class="card__tags"><span>Python</span><span>FaceNet</span><span>MTCNN</span><span>OpenCV</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/Attendence-Tracking-System" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card card--flagship" data-cat="ai-dev-tools">
+          <div class="card__top">
+            <span class="card__star" title="Flagship project">★</span>
+            <h3>AI Health Disease Prediction</h3>
+            <span class="card__badge">Public · MIT</span>
+          </div>
+          <p>Disease-prediction model over structured healthcare data, with feature engineering
+          and cross-validated evaluation.</p>
+          <ul class="card__diff">
+            <li class="diff-add">+ 91% accuracy · 0.89 F1 · 0.93 AUC-ROC</li>
+            <li class="diff-add">+ validated via 5-fold cross-validation</li>
+          </ul>
+          <div class="card__tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/health-disease-prediction-ai" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="ai-dev-tools">
+          <div class="card__top"><h3>Grape Disease Classifier</h3><span class="card__badge card__badge--private">Private</span></div>
+          <p>MobileNetV2 transfer-learning classifier for grape leaf disease, served through a
+          Flask backend API.</p>
+          <ul class="card__diff"><li class="diff-add">+ 98.2% accuracy across 4 disease classes</li></ul>
+          <div class="card__tags"><span>Python</span><span>TensorFlow</span><span>Flask</span></div>
+          <span class="card__link card__link--disabled">Private repo</span>
+        </article>
+
+        <article class="card" data-cat="ai-dev-tools">
+          <div class="card__top"><h3>Face Recognition — CNN + Data Augmentation</h3><span class="card__badge">Public</span></div>
+          <p>Image classifier exploring augmentation strategies to make a CNN face-recognition
+          model more robust to lighting and pose changes.</p>
+          <div class="card__tags"><span>Python</span><span>CNN</span><span>Data Augmentation</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/FACE-RECOGNITION-USING-DATA-AUGMENTATION-AND-CNN" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="ai-dev-tools">
+          <div class="card__top"><h3>HealthMate</h3><span class="card__badge">Public · MIT</span></div>
+          <p>Companion health app pulling patient data and ML predictions into one place for
+          quicker triage decisions.</p>
+          <div class="card__tags"><span>TypeScript</span><span>Healthcare</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/Healthmate" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="ai-dev-tools">
+          <div class="card__top"><h3>OpportunityScope</h3><span class="card__badge">Public</span></div>
+          <p>Earlier exploration in the same lineage as ProductScope — surfacing market
+          opportunities from scattered public data.</p>
+          <div class="card__tags"><span>Python</span><span>Data Aggregation</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/OpportunityScope" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <!-- healthcare -->
+        <article class="card" data-cat="healthcare">
+          <div class="card__top"><h3>Dental OPD Management System</h3><span class="card__badge">Public</span></div>
+          <p>Appointment and patient-record management for a dental OPD, built during the
+          TetherX Hackathon at VIT Chennai.</p>
+          <div class="card__tags"><span>JavaScript</span><span>Healthcare</span><span>Hackathon</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/tetherxfinal-dental" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="healthcare">
+          <div class="card__top"><h3>Dental Patient Query System</h3><span class="card__badge">Public</span></div>
+          <p>Lightweight tool for patients to raise and track queries with a dental practice.</p>
+          <div class="card__tags"><span>JavaScript</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/dental-patient-query" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="healthcare">
+          <div class="card__top"><h3>BloodOPD Authentication System</h3><span class="card__badge">Public</span></div>
+          <p>Auth layer securing access to a blood-bank / OPD records platform.</p>
+          <div class="card__tags"><span>TypeScript</span><span>Auth</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/Bloodopd-Auth" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <!-- smart-iot -->
+        <article class="card card--flagship" data-cat="smart-iot">
+          <div class="card__top">
+            <span class="card__star" title="Flagship project">★</span>
+            <h3>Real-Time Bus Tracking System</h3>
+            <span class="card__badge">Public · 32★</span>
+          </div>
+          <p>Live bus-tracking web app for commuters, showing real-time vehicle position and
+          estimated arrival on a map.</p>
+          <ul class="card__diff"><li class="diff-add">+ 32 GitHub stars from real users</li></ul>
+          <div class="card__tags"><span>JavaScript</span><span>Realtime</span><span>Maps</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/Real-Time-Bus-Tracking-System" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="smart-iot">
+          <div class="card__top"><h3>Smart Attendance System</h3><span class="card__badge card__badge--private">Private</span></div>
+          <p>Sensor-assisted attendance capture, a companion build to the face-recognition
+          version with a hardware trigger.</p>
+          <div class="card__tags"><span>IoT</span><span>Sensors</span></div>
+          <span class="card__link card__link--disabled">Private repo</span>
+        </article>
+
+        <article class="card" data-cat="smart-iot">
+          <div class="card__top"><h3>Water Filtration System</h3><span class="card__badge card__badge--private">Academic · Arduino</span></div>
+          <p>Sensor-driven water filtration rig — turbidity and flow sensors trigger filtration
+          stages automatically. First-year hardware build.</p>
+          <div class="card__tags"><span>Arduino</span><span>Sensors</span><span>C</span></div>
+          <span class="card__link card__link--disabled">Hardware build</span>
+        </article>
+
+        <article class="card" data-cat="smart-iot">
+          <div class="card__top"><h3>Photovoltaic Pavement Model</h3><span class="card__badge card__badge--private">Academic · Prototype</span></div>
+          <p>Prototype pavement panel that harvests solar energy from foot/vehicle traffic
+          areas — a second-semester energy systems project.</p>
+          <div class="card__tags"><span>Solar</span><span>Hardware</span></div>
+          <span class="card__link card__link--disabled">Hardware build</span>
+        </article>
+
+        <!-- web-apps -->
+        <article class="card" data-cat="web-apps">
+          <div class="card__top"><h3>PhD Application Portal</h3><span class="card__badge card__badge--private">Private</span></div>
+          <p>Multi-role portal handling PhD submissions, reviews and approvals across SRM
+          departments — built as part of my research-intern role.</p>
+          <div class="card__tags"><span>React</span><span>Tailwind CSS</span><span>FastAPI</span></div>
+          <span class="card__link card__link--disabled">Private repo</span>
+        </article>
+
+        <article class="card" data-cat="web-apps">
+          <div class="card__top"><h3>Faculty Leave Portal</h3><span class="card__badge card__badge--private">Private</span></div>
+          <p>Internal leave-request and approval workflow for faculty, replacing a paper-based
+          process.</p>
+          <div class="card__tags"><span>HTML</span><span>Workflow</span></div>
+          <span class="card__link card__link--disabled">Private repo</span>
+        </article>
+
+        <article class="card" data-cat="web-apps">
+          <div class="card__top"><h3>CivicLink</h3><span class="card__badge">Public</span></div>
+          <p>Civic-tech concept connecting residents with local issue reporting and updates.</p>
+          <div class="card__tags"><span>HTML</span><span>Civic Tech</span></div>
+          <a class="card__link" href="https://github.com/SanjayGoffl/civiclink" target="_blank" rel="noopener">View repo ↗</a>
+        </article>
+
+        <article class="card" data-cat="web-apps">
+          <div class="card__top"><h3>Admin Dashboard</h3><span class="card__badge card__badge--private">Private</span></div>
+          <p>Internal admin panel for managing users, records and permissions across the above
+          research tools.</p>
+          <div class="card__tags"><span>TypeScript</span><span>React</span></div>
+          <span class="card__link card__link--disabled">Private repo</span>
+        </article>
+
+        <!-- programming -->
+        <article class="card" data-cat="programming">
+          <div class="card__top"><h3>Snake Game in C</h3><span class="card__badge card__badge--private">Academic</span></div>
+          <p>Classic console Snake, built from scratch to learn pointers, structs and
+          terminal I/O — the first thing I shipped end-to-end.</p>
+          <div class="card__tags"><span>C</span><span>Console</span></div>
+          <span class="card__link card__link--disabled">First-semester project</span>
+        </article>
+
+        <!-- biz -->
+        <article class="card" data-cat="biz">
+          <div class="card__top"><h3>Elite Naturals — Website &amp; SEO</h3><span class="card__badge card__badge--private">Client work</span></div>
+          <p>Built and optimised a marketing site for a natural-products brand, improving
+          on-page SEO and load performance.</p>
+          <div class="card__tags"><span>Web</span><span>SEO</span></div>
+          <span class="card__link card__link--disabled">Case study on request</span>
+        </article>
+
+        <article class="card" data-cat="biz">
+          <div class="card__top"><h3>SAP BI Dashboard</h3><span class="card__badge card__badge--private">Internship</span></div>
+          <p>Business-intelligence dashboards and reporting workflows built during the SAP
+          internship, surfacing ERP data for decision-makers.</p>
+          <div class="card__tags"><span>SAP ABAP</span><span>BI Reporting</span></div>
+          <span class="card__link card__link--disabled">Internal to New Maars</span>
+        </article>
+
+        <!-- research -->
+        <article class="card" data-cat="research">
+          <div class="card__top"><h3>SAP BI Data Visualization — Research</h3><span class="card__badge card__badge--private">Research</span></div>
+          <p>Independent research into how SAP BI data visualisation supports faster,
+          better-informed business decision-making.</p>
+          <div class="card__tags"><span>Research</span><span>Data Viz</span></div>
+          <span class="card__link card__link--disabled">Write-up on request</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <p class="breadcrumb">~/portfolio/<span class="breadcrumb__file">experience.log</span></p>
+      <h2 id="experience-heading">experience.log</h2>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__body">
+            <p class="timeline__date">Jun 2025 — May 2026</p>
+            <h3>Research Intern — Full-Stack Developer</h3>
+            <p class="timeline__org">SRM Group of Institutions, Chennai</p>
+            <ul>
+              <li>Built responsive UI modules for 3+ research-linked academic and administrative
+              apps using React, Tailwind CSS and FastAPI.</li>
+              <li>Engineered a multi-role PhD Application Portal handling submissions, reviews
+              and approvals across departments.</li>
+              <li class="diff-del">− cut design-to-code turnaround by ~30% in a 6-member team</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__body">
+            <p class="timeline__date">May 2025 — Jun 2025</p>
+            <h3>SAP Intern</h3>
+            <p class="timeline__org">New Maars Software India Pvt Ltd, Chennai</p>
+            <ul>
+              <li>Worked on enterprise SAP ABAP workflows, BI reporting and cloud analytics.</li>
+              <li>Gained hands-on exposure to data modeling in large-scale ERP systems.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__body">
+            <p class="timeline__date">Sep 2024 — May 2028</p>
+            <h3>B.Tech, Artificial Intelligence &amp; Data Science</h3>
+            <p class="timeline__org">SRM Easwari Engineering College, Chennai · CGPA 8.79/10</p>
+            <p class="timeline__coursework">Coursework: Data Structures &amp; Algorithms, Machine Learning, Operating Systems, Database Systems, Computer Vision.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <p class="breadcrumb">~/portfolio/<span class="breadcrumb__file">skills.json</span></p>
+      <h2 id="skills-heading">skills.json</h2>
+
+      <pre class="json-block"><code><span class="jk">{</span>
+  <span class="jkey">"languages"</span>: [<span class="jstr">"Python"</span>, <span class="jstr">"JavaScript (ES6+)"</span>, <span class="jstr">"Java"</span>, <span class="jstr">"C++"</span>, <span class="jstr">"SQL"</span>],
+  <span class="jkey">"ai_ml"</span>: [<span class="jstr">"PyTorch"</span>, <span class="jstr">"TensorFlow"</span>, <span class="jstr">"Scikit-learn"</span>, <span class="jstr">"HuggingFace Transformers"</span>, <span class="jstr">"OpenCV"</span>, <span class="jstr">"FaceNet"</span>, <span class="jstr">"Ollama"</span>, <span class="jstr">"Pandas"</span>, <span class="jstr">"NumPy"</span>],
+  <span class="jkey">"web_backend"</span>: [<span class="jstr">"React"</span>, <span class="jstr">"Next.js"</span>, <span class="jstr">"FastAPI"</span>, <span class="jstr">"Tailwind CSS"</span>, <span class="jstr">"Streamlit"</span>, <span class="jstr">"REST APIs"</span>],
+  <span class="jkey">"cloud_databases"</span>: [<span class="jstr">"AWS (S3, DynamoDB, Bedrock, Amplify)"</span>, <span class="jstr">"MongoDB"</span>, <span class="jstr">"Supabase"</span>, <span class="jstr">"Firebase"</span>, <span class="jstr">"PostgreSQL"</span>],
+  <span class="jkey">"tools"</span>: [<span class="jstr">"Docker"</span>, <span class="jstr">"Git"</span>, <span class="jstr">"Linux"</span>, <span class="jstr">"GitHub Copilot Pro"</span>, <span class="jstr">"Jupyter"</span>, <span class="jstr">"Google Colab"</span>]
+<span class="jk">}</span></code></pre>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section" id="achievements" aria-labelledby="achievements-heading">
+      <p class="breadcrumb">~/portfolio/<span class="breadcrumb__file">achievements.md</span></p>
+      <h2 id="achievements-heading">achievements.md</h2>
+
+      <div class="achieve-grid">
+        <div class="achieve-col">
+          <h3>Hackathons</h3>
+          <ul class="achieve-list">
+            <li><span class="diff-add">+</span> 3rd Prize — NanoHack 2026, SIMATS Engineering</li>
+            <li><span class="diff-add">+</span> Shortlisted — AWS AI for Bharat Hackathon 2025</li>
+            <li><span class="diff-add">+</span> Participant — SAP Hackfest, Great Lakes Institute</li>
+            <li><span class="diff-add">+</span> TetherX Hackathon, VIT Chennai</li>
+          </ul>
+        </div>
+        <div class="achieve-col">
+          <h3>Recognition</h3>
+          <ul class="achieve-list">
+            <li><span class="diff-add">+</span> Selected for PRIDE Event 2025 — AI &amp; DS Dept., SRM Easwari</li>
+          </ul>
+          <h3>Certifications</h3>
+          <ul class="achieve-list">
+            <li><span class="diff-add">+</span> AWS Educate — ML Foundations &amp; Generative AI</li>
+            <li><span class="diff-add">+</span> Microsoft AI Innovation Challenge — Azure</li>
+            <li><span class="diff-add">+</span> Cisco Python Essentials</li>
+            <li><span class="diff-add">+</span> MongoDB Basics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-heading">
+      <p class="breadcrumb">~/portfolio/<span class="breadcrumb__file">contact.sh</span></p>
+      <h2 id="contact-heading">contact.sh</h2>
+      <p class="section__intro">Open to Data Science and Software Engineering internships — reach out however's easiest.</p>
+
+      <pre class="terminal-block" id="terminalBlock"><code><span class="prompt">$</span> whoami
+sanjay-g — AI/DS undergrad, Chennai, India
+
+<span class="prompt">$</span> ./contact --email
+<a href="mailto:sanjayguruvayurappan@gmail.com">sanjayguruvayurappan@gmail.com</a> <button class="copy-btn" data-copy="sanjayguruvayurappan@gmail.com" aria-label="Copy email">copy</button>
+
+
+<span class="prompt">$</span> ./contact --social
+<a href="https://github.com/SanjayGoffl" target="_blank" rel="noopener">github.com/SanjayGoffl</a>
+<a href="https://linkedin.com/in/sanjaygoffl1105/" target="_blank" rel="noopener">linkedin.com/in/sanjaygoffl1105</a>
+
+<span class="prompt">$</span> <span class="blink-cursor">▌</span></code></pre>
+
+      <div class="hero__cta">
+        <a href="mailto:sanjayguruvayurappan@gmail.com" class="btn btn--primary">Email me</a>
+        <a href="https://github.com/SanjayGoffl" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+        <a href="https://linkedin.com/in/sanjaygoffl1105/" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Built with plain HTML, CSS &amp; JS · Deployed on GitHub Pages · © <span id="year"></span> Sanjay G</p>
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
